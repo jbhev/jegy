@@ -1,6 +1,15 @@
 body{
     font-family: Arial, sans-serif;
 }
+header{
+    display: inline-block;
+}
+.b{
+    float: left;
+}
+.j{
+    float: right;
+}
 #jegy label, #jegy button{
     display: block;
 }
