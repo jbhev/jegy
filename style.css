@@ -2,10 +2,7 @@ body{
     font-family: Arial, sans-serif;
 }
 header{
-    display: inline-block;
-}
-.b{
-    float: left;
+    overflow: hidden;
 }
 .j{
     float: right;
